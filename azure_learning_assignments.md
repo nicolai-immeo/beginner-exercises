@@ -60,7 +60,22 @@
    }
    ```
 
-**Expected Output**: HTTP API that can create, read, update, and delete orders in Cosmos DB
+**Expected Output**: HTTP API that can create, read, update, and delete orders in Cosmos DB.
+
+
+
+
+Continue development, using DTO's, understand the best pattern when using DTO's.
+[Implement order endpoints](https://chatgpt.com/c/689ee0d7-b378-832d-890b-6b1c375d2209)
+
+- [x] Create the interface that interact with the database structure
+- [x] Restructure the code into a meaningful folder structure
+- [x] Setup a local database to test?
+- [x] Add a single endpoint
+- [ ] Deploy the database
+- [ ] Deploy a function that interacts with the database
+- [x] Change into use of DTOs
+- [ ] Write a test
 
 ---
 

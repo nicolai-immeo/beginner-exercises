@@ -1,0 +1,9 @@
+{
+  "profiles": {
+    "exercise_2": {
+      "commandName": "Project",
+      "commandLineArgs": "--port 7019",
+      "launchBrowser": false
+    }
+  }
+}

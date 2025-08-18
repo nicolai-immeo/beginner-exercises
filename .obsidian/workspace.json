@@ -170,17 +170,17 @@
   },
   "active": "ef4f11f88293af18",
   "lastOpenFiles": [
-    "src/exercise-1/bin/Release/net8.0/exercise-1.exe",
-    "src/exercise-1/bin/Release/net8.0/Microsoft.Extensions.Diagnostics.dll",
-    "src/exercise-1/bin/Release/net8.0/Microsoft.Extensions.DependencyInjection.Abstractions.dll",
-    "src/exercise-1/bin/Release/net8.0/Microsoft.Extensions.DependencyInjection.dll",
-    "src/exercise-1/bin/Release/net8.0/Microsoft.Extensions.Configuration.Json.dll",
-    "src/exercise-1/bin/Release/net8.0/Microsoft.Extensions.Configuration.UserSecrets.dll",
-    "src/exercise-1/bin/Release/net8.0/Microsoft.Extensions.Configuration.FileExtensions.dll",
-    "src/exercise-1/bin/Release/net8.0/Microsoft.Azure.Functions.Worker.Grpc.dll",
-    "src/exercise-1/obj/Release/net8.0/ref/exercise-1.dll",
-    "src/exercise-1/bin/Release/net8.0/Microsoft.Extensions.Configuration.Binder.dll",
-    "src/exercise-1/bin/Release/net8.0/Microsoft.Bcl.AsyncInterfaces.dll",
+    "src/exercise-2/obj/Debug/net9.0/WorkerExtensions/bin/Release/net8.0/bin/Microsoft.Extensions.Primitives.dll",
+    "src/exercise-2/obj/Debug/net9.0/WorkerExtensions/bin/Release/net8.0/bin/Microsoft.Extensions.Options.dll",
+    "src/exercise-2/obj/Debug/net9.0/WorkerExtensions/bin/Release/net8.0/bin/Microsoft.Extensions.Options.ConfigurationExtensions.dll",
+    "src/exercise-2/obj/Debug/net9.0/WorkerExtensions/bin/Release/net8.0/bin/Microsoft.Extensions.ObjectPool.dll",
+    "src/exercise-2/obj/Debug/net9.0/WorkerExtensions/bin/Release/net8.0/bin/Microsoft.Extensions.Hosting.dll",
+    "src/exercise-2/obj/Debug/net9.0/WorkerExtensions/bin/Release/net8.0/bin/Microsoft.Extensions.Hosting.Abstractions.dll",
+    "src/exercise-2/obj/Debug/net9.0/WorkerExtensions/bin/Release/net8.0/bin/Microsoft.Extensions.FileSystemGlobbing.dll",
+    "src/exercise-2/obj/Debug/net9.0/WorkerExtensions/bin/Release/net8.0/bin/Microsoft.Extensions.FileProviders.Physical.dll",
+    "src/exercise-2/obj/Debug/net9.0/WorkerExtensions/bin/Release/net8.0/bin/Microsoft.Extensions.FileProviders.Abstractions.dll",
+    "src/exercise-2/obj/Debug/net9.0/WorkerExtensions/bin/Release/net8.0/bin/Microsoft.Extensions.DependencyModel.dll",
+    "src/exercise-2/obj/Debug/net9.0/WorkerExtensions/bin/Release/net8.0/bin/Microsoft.Extensions.DependencyInjection.dll",
     "README.md"
   ]
 }
